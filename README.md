@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there👋
+Hi, I'm Evaline !
 
-<!--
-**evalinenkirote890-eve/evalinenkirote890-eve** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I’m currently working on android and Windows project 
 
-Here are some ideas to get you started:
+** 🏋‍♀️I’m currently learning designing, developing and maintaining software programs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##🫡 I’m looking forward to collaborate with other cross-functional teams in programming and software development 
+
+* 🤔 I’m looking for help with web development
+   
+## 💬 Ask me about programming languages and technology.
+
+** 📫 How to reach me:evalinenkirote890@gmail.com
+
+## 😄 Pronouns: she/her
+
+*** ⚡ Fun fact:I love travelling and hiking.
